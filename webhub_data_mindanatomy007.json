@@ -1,6 +1,6 @@
 {
   "channel": "@mindanatomy007",
-  "generated_at_utc": "2026-12-24 22:39 UTC",
+  "generated_at_utc": "2026-12-26 22:50 UTC",
   "episodes": [
     {
       "slot": "_L11",
@@ -97,21 +97,11 @@
       "slot": "_Q65",
       "title": "Winter Soldier Never Came Back the Same #WinterSoldier #Shorts",
       "pillar": "Marvel",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
+      "youtube_url": "https://youtube.com/shorts/HmbNPu_b9Z0",
+      "status_label": "Live on YouTube"
     }
   ],
   "debates": [
-    {
-      "date": "2026-12-25",
-      "character": "Arthur Morgan (RDR2)",
-      "caption": "Chapter 6 debate: Did Arthur Morgan truly redeem his soul before the mountain sunrise, or was it too late for forgiveness? Where do you stand? 🌄🤠"
-    },
-    {
-      "date": "2026-12-26",
-      "character": "Iron Man vs Captain America",
-      "caption": "In 2026 hindsight... was Tony Stark or Steve Rogers actually right in Civil War? No neutral answers allowed. Choose your side below 🛡️⚡"
-    },
     {
       "date": "2026-12-27",
       "character": "Peter Parker / Spider-Man",
@@ -121,6 +111,16 @@
       "date": "2026-12-28",
       "character": "The Dark Knight / Joker",
       "caption": "Name your masterpiece below. Let's see if anyone can ruin it 🍿🎬"
+    },
+    {
+      "date": "2026-12-29",
+      "character": "Elden Ring / God of War / Red Dead",
+      "caption": "Try to name a video game so good nobody can ruin it... I bet you can't 🎮🔥"
+    },
+    {
+      "date": "2026-12-30",
+      "character": "Batman vs Joker / Red Hood",
+      "caption": "Honest question: Does Batman's 'No-Kill Rule' save lives, or is he indirectly responsible for every Joker breakout? Team Bruce or Team Jason Todd? 🦇⚔️"
     }
   ]
 }
