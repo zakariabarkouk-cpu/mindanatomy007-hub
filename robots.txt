@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zakariabarkouk-cpu.github.io/mindanatomy007-hub/sitemap.xml
