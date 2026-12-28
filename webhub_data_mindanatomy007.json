@@ -1,6 +1,6 @@
 {
   "channel": "@mindanatomy007",
-  "generated_at_utc": "2026-12-26 23:05 UTC",
+  "generated_at_utc": "2026-12-28 21:39 UTC",
   "episodes": [
     {
       "slot": "_L11",
@@ -45,6 +45,34 @@
   ],
   "shorts": [
     {
+      "slot": "_Q76",
+      "title": "Why Rockstar Never Scripted This Fall #RDR2 #Shorts",
+      "pillar": "Gaming",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q75",
+      "title": "What Vulture Realized Before The Green Light Turned #Vulture #Shorts",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q74",
+      "title": "The Mistake That Broke Gotham's Protector #Bane #Shorts",
+      "pillar": "DC",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q73",
+      "title": "Why Hesitation Costs Everything On That Rooftop #Sekiro #Shorts",
+      "pillar": "Gaming",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
       "slot": "_Q72",
       "title": "The Voices That Followed Arthur On His Last Ride #RDR2 #Shorts",
       "pillar": "Videogaming",
@@ -71,47 +99,9 @@
       "pillar": "Marvel",
       "youtube_url": "",
       "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q68",
-      "title": "The Dying Promise That Actually Built Iron Man #IronMan #Shorts",
-      "pillar": "Marvel",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q67",
-      "title": "Why Henri Ducard Turned Bruce's Fear Into A Weapon #BatmanBegins #Shorts",
-      "pillar": "DC",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q66",
-      "title": "When You Realize Why Kratos Stopped #GodOfWar #Shorts",
-      "pillar": "Videogaming",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q65",
-      "title": "Winter Soldier Never Came Back the Same #WinterSoldier #Shorts",
-      "pillar": "Marvel",
-      "youtube_url": "https://youtube.com/shorts/HmbNPu_b9Z0",
-      "status_label": "Live on YouTube"
     }
   ],
   "debates": [
-    {
-      "date": "2026-12-27",
-      "character": "Peter Parker / Spider-Man",
-      "caption": "Let's see who ruins your life in the replies 🕷️👇"
-    },
-    {
-      "date": "2026-12-28",
-      "character": "The Dark Knight / Joker",
-      "caption": "Name your masterpiece below. Let's see if anyone can ruin it 🍿🎬"
-    },
     {
       "date": "2026-12-29",
       "character": "Elden Ring / God of War / Red Dead",
@@ -121,6 +111,16 @@
       "date": "2026-12-30",
       "character": "Batman vs Joker / Red Hood",
       "caption": "Honest question: Does Batman's 'No-Kill Rule' save lives, or is he indirectly responsible for every Joker breakout? Team Bruce or Team Jason Todd? 🦇⚔️"
+    },
+    {
+      "date": "2026-12-31",
+      "character": "Iron Man vs Captain America",
+      "caption": "In 2026 hindsight... was Tony Stark or Steve Rogers actually right in Civil War? No neutral answers allowed. Choose your side below 🛡️⚡"
+    },
+    {
+      "date": "2027-01-01",
+      "character": "Peter Parker / Spider-Man",
+      "caption": "Let's see who ruins your life in the replies 🕷️👇"
     }
   ]
 }
