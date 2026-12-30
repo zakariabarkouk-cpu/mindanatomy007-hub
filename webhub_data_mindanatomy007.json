@@ -1,14 +1,24 @@
 {
   "channel": "@mindanatomy007",
-  "generated_at_utc": "2026-12-28 21:39 UTC",
+  "generated_at_utc": "2026-12-30 21:15 UTC",
   "episodes": [
+    {
+      "slot": "_L12",
+      "title": "Why Every Batman Villain Exposed A Flaw In His Code",
+      "pillar": "DC Comics",
+      "duration": "09m07s",
+      "youtube_video_id": "",
+      "youtube_url": "",
+      "thumb_rel": "assets_mindanatomy007/thumb_video_batman_code_flaws_L12.jpg",
+      "summary": "Batman's unbreakable rule feels invincible against ordinary street criminals. Across Batman Begins, The Dark Knight, The Dark Knight Rises, and The Batman, every major villain expo"
+    },
     {
       "slot": "_L11",
       "title": "Why Arthur Morgan Hid The Real Reason He Changed",
       "pillar": "Videogaming",
       "duration": "02m47s",
-      "youtube_video_id": "",
-      "youtube_url": "",
+      "youtube_video_id": "1f2B4ddfWyg",
+      "youtube_url": "https://youtu.be/1f2B4ddfWyg",
       "thumb_rel": "assets_mindanatomy007/thumb_video_arthur_morgan_redemption_mindset_L11.jpg",
       "summary": "Most players assume Arthur Morgan only changed because he ran out of time. Looking closely at his confessions and final ride shows he spent years fighting his own loyalty."
     },
@@ -45,8 +55,22 @@
   ],
   "shorts": [
     {
+      "slot": "_Q78",
+      "title": "Why Messmer Crushed His Own Grace Before Dying",
+      "pillar": "Videogaming",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q77",
+      "title": "Why Green Goblin, Doc Ock & Vulture Felt So Human",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
       "slot": "_Q76",
-      "title": "Why Rockstar Never Scripted This Fall #RDR2 #Shorts",
+      "title": "Why Arthur Morgan Tested This Unscripted RDR2 Fall",
       "pillar": "Gaming",
       "youtube_url": "",
       "status_label": "Scheduled Next"
@@ -60,14 +84,14 @@
     },
     {
       "slot": "_Q74",
-      "title": "The Mistake That Broke Gotham's Protector #Bane #Shorts",
+      "title": "The Mistake That Broke Batman Inside Gotham Sewer",
       "pillar": "DC",
       "youtube_url": "",
       "status_label": "Scheduled Next"
     },
     {
       "slot": "_Q73",
-      "title": "Why Hesitation Costs Everything On That Rooftop #Sekiro #Shorts",
+      "title": "Why Sekiro Hesitation Ends This Duel Fast",
       "pillar": "Gaming",
       "youtube_url": "",
       "status_label": "Scheduled Next"
@@ -85,33 +109,9 @@
       "pillar": "Videogaming",
       "youtube_url": "",
       "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q70",
-      "title": "Why The Riddler Wanted Gotham Watching This Broadcast #TheBatman #Shorts",
-      "pillar": "DC",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q69",
-      "title": "What Green Goblin Wanted to Prove Against Spider-Man #GreenGoblin #Shorts",
-      "pillar": "Marvel",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
     }
   ],
   "debates": [
-    {
-      "date": "2026-12-29",
-      "character": "Elden Ring / God of War / Red Dead",
-      "caption": "Try to name a video game so good nobody can ruin it... I bet you can't 🎮🔥"
-    },
-    {
-      "date": "2026-12-30",
-      "character": "Batman vs Joker / Red Hood",
-      "caption": "Honest question: Does Batman's 'No-Kill Rule' save lives, or is he indirectly responsible for every Joker breakout? Team Bruce or Team Jason Todd? 🦇⚔️"
-    },
     {
       "date": "2026-12-31",
       "character": "Iron Man vs Captain America",
@@ -121,6 +121,16 @@
       "date": "2027-01-01",
       "character": "Peter Parker / Spider-Man",
       "caption": "Let's see who ruins your life in the replies 🕷️👇"
+    },
+    {
+      "date": "2027-01-02",
+      "character": "The Dark Knight / Joker",
+      "caption": "Name your masterpiece below. Let's see if anyone can ruin it 🍿🎬"
+    },
+    {
+      "date": "2027-01-03",
+      "character": "Elden Ring / God of War / Red Dead",
+      "caption": "Try to name a video game so good nobody can ruin it... I bet you can't 🎮🔥"
     }
   ]
 }
