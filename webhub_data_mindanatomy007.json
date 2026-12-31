@@ -1,6 +1,6 @@
 {
   "channel": "@mindanatomy007",
-  "generated_at_utc": "2026-12-31 00:22 UTC",
+  "generated_at_utc": "2026-12-31 09:16 UTC",
   "episodes": [
     {
       "slot": "_L12",
@@ -113,11 +113,6 @@
   ],
   "debates": [
     {
-      "date": "2026-12-31",
-      "character": "Iron Man vs Captain America",
-      "caption": "In 2026 hindsight... was Tony Stark or Steve Rogers actually right in Civil War? No neutral answers allowed. Choose your side below 🛡️⚡"
-    },
-    {
       "date": "2027-01-01",
       "character": "Peter Parker / Spider-Man",
       "caption": "Let's see who ruins your life in the replies 🕷️👇"
@@ -131,6 +126,11 @@
       "date": "2027-01-03",
       "character": "Elden Ring / God of War / Red Dead",
       "caption": "Try to name a video game so good nobody can ruin it... I bet you can't 🎮🔥"
+    },
+    {
+      "date": "2027-01-04",
+      "character": "Batman vs Joker / Red Hood",
+      "caption": "Honest question: Does Batman's 'No-Kill Rule' save lives, or is he indirectly responsible for every Joker breakout? Team Bruce or Team Jason Todd? 🦇⚔️"
     }
   ]
 }
