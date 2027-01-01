@@ -1,7 +1,17 @@
 {
   "channel": "@mindanatomy007",
-  "generated_at_utc": "2026-12-31 09:16 UTC",
+  "generated_at_utc": "2027-01-01 20:07 UTC",
   "episodes": [
+    {
+      "slot": "_L13",
+      "title": "Why Iconic Bosses Break Their Own Code When Cornered",
+      "pillar": "Videogaming",
+      "duration": "08m16s",
+      "youtube_video_id": "",
+      "youtube_url": "",
+      "thumb_rel": "assets_mindanatomy007/thumb_video_gaming_discipline_breaks_L13.jpg",
+      "summary": "From Sekiro's Genichiro shedding his honor on Ashina's rooftop to Elden Ring's Messmer crushing Marika's golden seal, every unforgettable boss reveals who they really are once rest"
+    },
     {
       "slot": "_L12",
       "title": "Why Every Marvel Villain Exposed A Hero's Blind Spot",
@@ -55,6 +65,48 @@
   ],
   "shorts": [
     {
+      "slot": "_Q84",
+      "title": "Why Green Goblin Always Outlasted Norman Osborn",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q83",
+      "title": "Why Three Marvel Villains Believed They Were Saving Everything",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q82",
+      "title": "Why Genichiro Chose Desperation Over Honor",
+      "pillar": "Videogaming",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q81",
+      "title": "Why Queen Marika Exiled Her Strongest Loyal Warriors",
+      "pillar": "Videogaming",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q80",
+      "title": "Why Green Goblin Let Mercy Turn Into A Trap",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
+      "slot": "_Q79",
+      "title": "The Moment Tony Stark Stopped Escaping His Past",
+      "pillar": "Marvel",
+      "youtube_url": "",
+      "status_label": "Scheduled Next"
+    },
+    {
       "slot": "_Q78",
       "title": "Why Messmer Crushed His Own Grace Before Dying",
       "pillar": "Videogaming",
@@ -67,56 +119,9 @@
       "pillar": "Marvel",
       "youtube_url": "",
       "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q76",
-      "title": "Why Arthur Morgan Tested This Unscripted RDR2 Fall",
-      "pillar": "Gaming",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q75",
-      "title": "What Vulture Realized Before The Green Light Turned #Vulture #Shorts",
-      "pillar": "Marvel",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q74",
-      "title": "The Mistake That Broke Batman Inside Gotham Sewer",
-      "pillar": "DC",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q73",
-      "title": "Why Sekiro Hesitation Ends This Duel Fast",
-      "pillar": "Gaming",
-      "youtube_url": "https://youtube.com/shorts/_c5fASvN3EU",
-      "status_label": "Live on YouTube"
-    },
-    {
-      "slot": "_Q72",
-      "title": "The Voices That Followed Arthur On His Last Ride #RDR2 #Shorts",
-      "pillar": "Videogaming",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
-    },
-    {
-      "slot": "_Q71",
-      "title": "The Quiet Moment Arthur Dropped His Pride #RDR2 #Shorts",
-      "pillar": "Videogaming",
-      "youtube_url": "",
-      "status_label": "Scheduled Next"
     }
   ],
   "debates": [
-    {
-      "date": "2027-01-01",
-      "character": "Peter Parker / Spider-Man",
-      "caption": "Let's see who ruins your life in the replies 🕷️👇"
-    },
     {
       "date": "2027-01-02",
       "character": "The Dark Knight / Joker",
@@ -131,6 +136,11 @@
       "date": "2027-01-04",
       "character": "Batman vs Joker / Red Hood",
       "caption": "Honest question: Does Batman's 'No-Kill Rule' save lives, or is he indirectly responsible for every Joker breakout? Team Bruce or Team Jason Todd? 🦇⚔️"
+    },
+    {
+      "date": "2027-01-05",
+      "character": "Iron Man vs Captain America",
+      "caption": "In 2026 hindsight... was Tony Stark or Steve Rogers actually right in Civil War? No neutral answers allowed. Choose your side below 🛡️⚡"
     }
   ]
 }
